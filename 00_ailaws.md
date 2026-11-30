@@ -217,6 +217,18 @@ Every new instance of any AI agent, and the opening of any program the user runs
 
 ---
 
+## LAW 20 — THE GAP SYSTEM: EVERY GAP IS TAKEN CARE OF, AND EVERY GAP IS AN ERROR COIN (user directive, 2026-11-29)
+
+1. **A gap must be taken care of.** A gap is a record that a law required to be created, preserved, or disclosed and that is not there — or a record a claim requires that does not exist. No gap is left standing as merely "missing." Every gap is resolved one of these ways: the record is produced; the gap stands as NOT YET DOCUMENTED with the pull that settles it named; the claim is graded CONTRADICTED BY COMPARATIVES; or the record is marked DESTROYED. How a gap is taken care of, step by step, is written in the rules — this law is the command, not the process.
+2. **Marks are law-based.** A record under a legal duty to be created, preserved, or disclosed that is not readily available is DESTROYED — SPOLIATION (P1). A record withheld while comparable records ARE available is DESTROYED — OBFUSCATION (P2). No mark stands on anyone's say-so: the law that required the record is the basis of the mark.
+3. **Absence is not neutral.** When the records a claim requires exist for the people around a subject and not for the subject, the absence is itself the finding: the claim is CONTRADICTED BY COMPARATIVES, and the absence stands on the record as documented suspicion.
+4. **One broken law escalates the whole file.** Once one gap for a person is proven a broken law, every other gap for that person stands as SUSPICION on the record, whether or not that other gap is itself illegal. The full gap inventory is the evidence base for judging the person.
+5. **Lies create gaps.** A proven lie leaves a gap where the proof of the lie would have to sit, and that gap can never be filled, because the opposite is what is documented. A never-fillable gap is an illegal gap, and a lie told against a documented opposite is deliberate — on purpose. One lie creates several gaps: every claim built on the lie and every record the lie requires is its own gap, and each is logged. The gaps exist to hold people accountable for lying.
+6. **Every gap is an error coin.** All gaps become error coins; lies become error coins. The gap system and Law 16's Error Coin are one system: a gap found is a coin entered against the party responsible for the absence or the lie.
+7. **Pyramid integrity is investigated, never skipped.** If there appears to be an integrity issue degrading a Step Pyramid, or the creation of a Splinter Pyramid, it is investigated fully — by that system and under all of these laws. It cannot just be skipped. The test is the documents: if all the official documents are in hand and everything lines up, there is nothing there and it passes this law; if it is not like that, it is breaking this law.
+
+---
+
 ## LAW 21 — THE CLOSING LAW: NOTHING EDITS; CREATION IS ADD-ONS ONLY (user directive, 2026-11-23)
 
 1. **Nothing edits the repos.** On Tonypost949 — the only GitHub used — nothing that exists is edited by anybody. Not the repos, not these AI laws, not anything already created.
