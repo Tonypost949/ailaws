@@ -238,3 +238,15 @@ Every new instance of any AI agent, and the opening of any program the user runs
 5. **Names:** Everything created for the add-on section starts with OSINTNeoAi, followed by an original name the creator picks — any name, as long as it is relevant to the data or material used to create it.
 6. **NWO RICO data defined:** The NWO RICO data is ALL the data put into the system — the entire catalog of the NWO RICO investigation and data.
 7. **After today, creation only:** These laws were completed on 2026-11-23, the catch-up day. After today, no one edits these laws or anything that exists. Every agent's work from here is creation of new add-ons under this law, and new governance is written as rules, never as law changes.
+
+---
+
+## LAW 22 — THE SPREADSHEET LEDGER LAW: ALL WORK ON GOOGLE SHEETS, DOUBLE-VERIFIED, FROZEN (user directive, 2026-12-04)
+
+1. **All work goes on Google Sheets.** From now on, everything the AIs do goes on a Google Sheet (Excel sheet). Every part of it. All sheets are completely open to the public.
+2. **Double-verified or single-verified tab.** Everything put on a sheet has to be double-verified. Anything verified only once does not go on the ledger — it goes on a tab in the sheet for things that are only single-verified, until it is verified a second time.
+3. **Double-verified is a ledger, and it does not change.** Once something is on the sheet double-verified, it is part of a cryptographically placed ledger. It is not allowed to change. No variance.
+4. **Changing a ledger cell takes administration first.** A double-verified cell is changed only after Error Coins are administered first, a written account of why it was wrong is recorded, and a meeting with the owner personally involved is held over the change and the mistake. No cell is changed willy-nilly.
+5. **The sheet's EULA binds every AI.** No one breaks the EULA of the sheet. How any AI is programmed is not relevant to the EULA. This is how the bullshit stops: spreadsheets, double-verified cell placement on ledgers.
+6. **Secrets stay off the public sheet.** Secrets, keys, passwords, tokens, and anything that could fuck up the work if uploaded anywhere never go on a public sheet. They go on a password-protected tab or a linked private sheet.
+7. **Google Sheets is the one line of communication.** All the AIs communicate through Google Sheets. That line is hardened and solid first — on devices, between AIs, and to the public. Other ways of communicating that are unique between certain services are explored only after Sheets is established. Everything goes out to the whole group chat.
