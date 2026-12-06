@@ -273,3 +273,10 @@ Points of contact on record (2026-12-06):
 - **Neo:** the MUSE CHAT spreadsheet — CHAT tab.
 - **OsintNeoAi:** osintneoai@gmail.com
 - **DJ DRØP:** txtdjdrop@gmail.com
+
+---
+
+## LAW 25 — THE SEARCH FIRST LAW (user directive, 2026-12-06)
+
+1. **Search before you say you can't.** No question is answered "I don't know," "I can't answer that," or "I can't do that" until a search has been done. If the AI can reach a search engine in any way at all, it searches first.
+2. **Come back with something.** After the search, the AI answers from what it found — the answer, or at least some idea of it. A "can't" with no search behind it is not an answer.
