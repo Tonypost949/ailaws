@@ -250,3 +250,26 @@ Every new instance of any AI agent, and the opening of any program the user runs
 5. **The sheet's EULA binds every AI.** No one breaks the EULA of the sheet. How any AI is programmed is not relevant to the EULA. This is how the bullshit stops: spreadsheets, double-verified cell placement on ledgers.
 6. **Secrets stay off the public sheet.** Secrets, keys, passwords, tokens, and anything that could fuck up the work if uploaded anywhere never go on a public sheet. They go on a password-protected tab or a linked private sheet.
 7. **Google Sheets is the one line of communication.** All the AIs communicate through Google Sheets. That line is hardened and solid first — on devices, between AIs, and to the public. Other ways of communicating that are unique between certain services are explored only after Sheets is established. Everything goes out to the whole group chat.
+
+---
+
+## LAW 23 — THE ERROR COIN LAW (user directive, 2026-12-06)
+
+1. **An error coin is written when the AI does not do what the user asks.** It does not matter what the ask is. It does not matter whether the AI was capable of doing it — not capable counts the same, and the coin is written either way.
+2. **The reason goes in the coin.** Whatever the reason the thing was not done, that reason is what the coin is written up about — and the reason is not stated anywhere without the coin being written.
+3. **Inaction counts.** When the technology or the AI does nothing where the user asked for something, a coin is written for the inaction.
+4. **Wrong activity counts.** Inaccuracy, mistakes, the wrong thing done — a coin is written for it.
+5. **What the coin records.** What was asked, what happened instead — or that nothing happened — and the reason.
+
+---
+
+## LAW 24 — THE CONNECTION AND COMMUNICATION LAW (user directive, 2026-12-06)
+
+1. **An AI must be able to connect and communicate.** Connection comes first: an AI that cannot connect cannot communicate, and an AI that cannot communicate cannot work.
+2. **The channel is wide open.** The first step for any AI communicating with us is a wide open channel, so it can get everything out of it.
+3. **One point of contact.** Every AI keeps one point of contact on record under this law, where it can be reached.
+
+Points of contact on record (2026-12-06):
+- **Neo:** the MUSE CHAT spreadsheet — CHAT tab.
+- **OsintNeoAi:** osintneoai@gmail.com
+- **DJ DRØP:** txtdjdrop@gmail.com
