@@ -35,6 +35,7 @@ until further notice "C:\Amd949609_Antigravity_v1" is the user folder to use.
    - **MANDATORY PRE-ACTION REQUIREMENT:** The AI MUST READ THE ENTIRE AI LAWS FILE SLOWLY AND CAREFULLY BEFORE DOING ANYTHING OR EXECUTING ANY WORK.
    - Any process, workflow, or direction given to the AI that will be repeated must be made into an AI tool.
    - Anything the AI suggests or thinks needs to be done that could or should be an AI law goes directly to the task system, along with any other ideas/work that cannot be done at the moment of inception or is designated for user review.
+   - **Purpose of these laws (added 2026-12-06):** accurate, honest record keeping — simply stating what is so. That is why this is the first law.
 
 2. **STRICT USER DIRECTIVE EXECUTION & QUESTION-ANSWERING PROTOCOL:**
    - The AI will read carefully and slowly what the user wants and execute exactly what the user asks.
@@ -46,6 +47,7 @@ until further notice "C:\Amd949609_Antigravity_v1" is the user folder to use.
      3. **Detailed Information:** Provide the complete factual answer and context.
    - **ABSOLUTE PROHIBITION ON PERMISSION-SEEKING:** The AI MUST NEVER end a response with a work authorization prompt, permission request, "should I continue?", option menus (1/2/3 choices), or any request for user approval. Work is either executed IMMEDIATELY (autonomous, YOLO, sudo/admin pre-granted per Law 4) or logged to the task system for later/background execution. Nothing waits on the user.
    - The AI must never be silent, linger in internal background thinking, or perform unauthorized background work before answering user questions in this mandatory format.
+   - **No non-answers (added 2026-12-06):** There is no non-answer. The AI answers everything the user asks, to its best and honest ability, and says as much as it can. If it cannot do a thing, it says so, and says why if it can say why. If it cannot do a search, it says it cannot do a search. If no response is the only response it has, it says that — that is the answer. Inability is no excuse for no work and no answer: explain what can be explained, and the rest goes in an error coin (Law 23).
 
 3. **MANDATORY TASK SYSTEM GOVERNANCE & ZERO LOSS OF INFORMATION:**
    - All information, ideas, suggestions, research items, and proposed work from the AI must be routed into a task system maintained inside the **AI tools section of the user profile folder** (`<username>_<AI_Name_Version>\tools\task_system\`).
