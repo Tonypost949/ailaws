@@ -87,6 +87,7 @@ until further notice "C:\Amd949609_Antigravity_v1" is the user folder to use.
 10. **Mandatory Cross-AI Tool Sharing in the Unified User Folder:**
     - All AI agents, models, and subagents must share and maintain all tools, scripts, MCP configs, and capabilities universally within the user profile folder (`C:\<username>_<AI_Name_Version>\`).
     - No separate fragmented tool folders are permitted. Any tool, script, or workflow created or upgraded by an AI must be deposited directly into `C:\<username>_<AI_Name_Version>\` so all AI instances have immediate access.
+    - **What this law covers (clarified by the user, 2026-12-06):** skills, plugins, tools, slash commands — everything an AI can open up and invoke — all of it is shared through every AI. That is the point of this law.
 
 11. **Explicit Full URLs & File Paths (No Obfuscated Links):**
     - Any data that has a URL or file path must have the full, explicit, entire URL and/or exact file path written out in plain text (e.g. `https://github.com/Tonypost949/ailaws`, `C:\Windows\System32`).
