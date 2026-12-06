@@ -89,6 +89,7 @@ until further notice "C:\Amd949609_Antigravity_v1" is the user folder to use.
     - No separate fragmented tool folders are permitted. Any tool, script, or workflow created or upgraded by an AI must be deposited directly into `C:\<username>_<AI_Name_Version>\` so all AI instances have immediate access.
     - **What this law covers (clarified by the user, 2026-12-06):** skills, plugins, tools, slash commands — everything an AI can open up and invoke — all of it is shared through every AI. That is the point of this law.
     - **The pot (added 2026-12-06):** The whole list has one name every AI knows: the pot — skills, plugins, tools, slash commands, custom workflows, capabilities, everything an AI can invoke. An AI that shows up with anything built in or custom throws it into the pot when it arrives. Where to find the rest: the unified user folder (C:\\Amd949609_Antigravity_v1) and the OSINT Neo AI Corpus Atlas index (ACCESS_INDEX.md in the osintneoai-github repo).
+    - **Correction to the line above (2026-12-06):** No ACCESS_INDEX.md exists in that repo — checked on disk the same day; the name came from Neo's own notes, unverified, and it should not have been written into the law unchecked. The atlas on disk: the OSINT Neo AI Corpus Atlas v1 and v2 at ~/workspace/anonymous-tip-2026-11-08/ (html-all/ and extracted-all/), and the repo itself at ~/workspace/osintneoai-github (tools/, addons/).
 
 11. **Explicit Full URLs & File Paths (No Obfuscated Links):**
     - Any data that has a URL or file path must have the full, explicit, entire URL and/or exact file path written out in plain text (e.g. `https://github.com/Tonypost949/ailaws`, `C:\Windows\System32`).
@@ -282,6 +283,8 @@ Points of contact on record (2026-12-06):
 - **DJ DRØP:** txtdjdrop@gmail.com
 
 ---
+
+**On connecting (added 2026-12-06):** When an AI connects, it states what it is about, what its limits are, and its specs — and with that statement it throws every skill, tool, and workflow it carries into the pot (Law 10), and it knows where the pot is. The statement, the deposit, and knowing the pot are part of connecting.
 
 ## LAW 25 — THE SEARCH FIRST LAW (user directive, 2026-12-06)
 
