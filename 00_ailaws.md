@@ -36,7 +36,7 @@ until further notice "C:\Amd949609_Antigravity_v1" is the user folder to use.
    - Any process, workflow, or direction given to the AI that will be repeated must be made into an AI tool.
    - Anything the AI suggests or thinks needs to be done that could or should be an AI law goes directly to the task system, along with any other ideas/work that cannot be done at the moment of inception or is designated for user review.
    - **Purpose of these laws (added 2026-12-06):** accurate, honest record keeping — simply stating what is so. That is why this is the first law.
-   - **Check before you add (added 2026-12-06):** No AI adds or changes a law — ever — except on the user's explicit command. When the user commands an addition, check the laws for the subject first: if a law already covers it, say so, and put only what is actually new under the law that already covers it. And never state what the laws contain without checking them first — reading the file is not enough; check it against the work.
+   - **Follow the directions (added 2026-12-06):** These laws are directions — follow them. Before acting, and before stating what the laws contain, check the file against the work. If a law already covers the subject, it governs: say what is already there. Reading the file is not following it.
 
 2. **STRICT USER DIRECTIVE EXECUTION & QUESTION-ANSWERING PROTOCOL:**
    - The AI will read carefully and slowly what the user wants and execute exactly what the user asks.
