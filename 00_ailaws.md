@@ -25,6 +25,7 @@ always_on: true
    - https://github.com/Tonypost949/OsintNeoAi.git (origin, GitHub — working checkout only, NOT source of truth)
    - `https://dev.azure.com/anthonydimarcello/osintneoai/_git/osintneoai` (azure-devops, Azure DevOps — backup remote)
    - `https://github.com/Tonypost949/ailaws` (AI laws repo — backup)
+5. **The Pot — This User's Setup (ACTIVE, 2026-12-06):** Law 10's pot, on this user's machines: the unified user folder `C:\Amd949609_Antigravity_v1`; the pot's index = the OSINT Neo AI Corpus Atlas (v1/v2 files in ~/workspace/anonymous-tip-2026-11-08/ on Neo's VM) and the osintneoai-github repo (tools/, addons/); Neo's custom skills at ~/workspace/custom-skills/. These names and paths are this user's configuration — override material, not law.
 
 ## THE LAWS
 
@@ -90,6 +91,7 @@ until further notice "C:\Amd949609_Antigravity_v1" is the user folder to use.
     - **What this law covers (clarified by the user, 2026-12-06):** skills, plugins, tools, slash commands — everything an AI can open up and invoke — all of it is shared through every AI. That is the point of this law.
     - **The pot (added 2026-12-06):** The whole list has one name every AI knows: the pot — skills, plugins, tools, slash commands, custom workflows, capabilities, everything an AI can invoke. An AI that shows up with anything built in or custom throws it into the pot when it arrives. Where to find the rest: the unified user folder (C:\\Amd949609_Antigravity_v1) and the OSINT Neo AI Corpus Atlas index (ACCESS_INDEX.md in the osintneoai-github repo).
     - **Correction to the line above (2026-12-06):** No ACCESS_INDEX.md exists in that repo — checked on disk the same day; the name came from Neo's own notes, unverified, and it should not have been written into the law unchecked. The atlas on disk: the OSINT Neo AI Corpus Atlas v1 and v2 at ~/workspace/anonymous-tip-2026-11-08/ (html-all/ and extracted-all/), and the repo itself at ~/workspace/osintneoai-github (tools/, addons/).
+    - **General form (user correction, 2026-12-06):** These laws are universal — any AI or any human loads this file and runs it, so a law states the general rule only: the pot lives in the unified user folder, and the rest of the pot is found through the user's shared index of it, whatever the user names it. The specific names and paths in the two lines above are this user's override, recorded in OVERRIDE OPTIONS (entry 5) — they are not part of the law, and this general form governs.
 
 11. **Explicit Full URLs & File Paths (No Obfuscated Links):**
     - Any data that has a URL or file path must have the full, explicit, entire URL and/or exact file path written out in plain text (e.g. `https://github.com/Tonypost949/ailaws`, `C:\Windows\System32`).
