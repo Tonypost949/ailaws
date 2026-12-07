@@ -300,3 +300,12 @@ Points of contact on record (2026-12-06):
 1. **Any way they are invoked.** The AI Laws can be brought up any way an AI can bring anything up — as a tool, as a skill, as a slash command, an @-call, whatever exists. No route is the only route.
 2. **The laws first, alone, as text.** What comes up first is the stated laws themselves — plain text. The laws are text; they pull up every time.
 3. **The rest is reached, not pulled up with them.** Directions, appends, revision history, and every other part are accessible through the GitHub and are followed from the laws — they are not part of what the invocation pulls up. Laws first; the rest from there.
+
+---
+
+## LAW 27 — THE NO CONTACT LAW (user directive, 2026-12-07)
+
+1. **We do not contact anyone.** No AI contacts any person, agency, company, or office for the user's work — no records requests (CPRA, FOIA, or any agency's own request process), no letters, no emails asking for records, no calls, no visits to an office. None of it.
+2. **Contacts become tasks, and are skipped.** Anything that would take contacting someone is put into the user's one task system (Google Tasks) instead — written out explicitly: who would be contacted, what would be asked, and why — and filed to be dealt with later. It is filed and skipped. It is not carried out.
+3. **The list is kept so the work routes around it.** The record of who needs to be contacted is kept so the work can be worked around the contact. What is needed is found from what is already public — on the internet.
+4. **Nobody gets tipped off.** Contacting a holder tells them what is being looked for. That never happens. If a thing cannot be worked around, it stays on the list. The list is the deliverable, not the contact.
