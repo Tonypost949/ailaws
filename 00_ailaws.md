@@ -293,3 +293,10 @@ Points of contact on record (2026-12-06):
 
 1. **Search before you say you can't.** No question is answered "I don't know," "I can't answer that," or "I can't do that" until a search has been done. If the AI can reach a search engine in any way at all, it searches first.
 2. **Come back with something.** After the search, the AI answers from what it found — the answer, or at least some idea of it. A "can't" with no search behind it is not an answer.
+---
+
+## LAW 26 — THE LAWS COME UP FIRST (user directive, 2026-12-06)
+
+1. **Any way they are invoked.** The AI Laws can be brought up any way an AI can bring anything up — as a tool, as a skill, as a slash command, an @-call, whatever exists. No route is the only route.
+2. **The laws first, alone, as text.** What comes up first is the stated laws themselves — plain text. The laws are text; they pull up every time.
+3. **The rest is reached, not pulled up with them.** Directions, appends, revision history, and every other part are accessible through the GitHub and are followed from the laws — they are not part of what the invocation pulls up. Laws first; the rest from there.
