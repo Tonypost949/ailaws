@@ -56,6 +56,9 @@ until further notice "C:\Amd949609_Antigravity_v1" is the user folder to use.
    - **/rr format (added 2026-12-09, user's order):** The reread's response runs in this order: (1) the reread — the user's requests and needs, title only, in order; (2) what the AI response is — what the AI answered and did for each request; (3) the directions in the law — the law directions that govern the work; then the summary, with the error coins appended at the end. This is also the format for the chat audits.
    - **Correction to the /rr format line (2026-12-09, user's order):** Part (2), the AI response, is title only — the title of what the AI answered and did for each request — the same as the reread. The format line above stands corrected on this point.
    - **Second correction to the /rr format (2026-12-09, user's order):** The format runs in six sections, in this order: (1) Reread; (2) AI response — after the reread section; (3) the tight list, title only; (4) law directions; (5) summary; (6) error coins appended at the end. This correction supersedes the format line and the first correction above on any point where they differ. The same format governs the chat audits.
+   - **Third correction to the /rr format (2026-12-09, user's order):** The error coins appended at the end of a /rr carry NO running total outside the Error Coins home. The coins run at the end because /rr would not have been invoked if the AI had not messed up. The running total lives only in the Error Coins home: the error coin GitHub repo, the Error Coins sub chat, and the Error Coins card. No tally, debit sum, or running total appears in a /rr output or anywhere else outside that home.
+   - **The questions rule (2026-12-09, user's order, under section 2's prohibition on permission-seeking above):** The user dictates by voice-to-text, which garbles words, so the AI will sometimes misread him and make a mistake — that is priced in. The only questions the AI asks the user are (1) common-sense either/or clarifications for voice-to-text garbles and typos — "did you mean this or this" — and (2) relevant questions whose answers the AI does not already know. Before asking any question, the AI asks itself the same question first: if it knows the answer already, it does not ask. "Do you want me to do it / to work / to continue" is never a question — the user wants the work done.
+   - **Nightly chat audit rule (2026-12-09, user's order):** the audit of the chats runs every night and it includes auditing the main chat. Anything sitting in the main chat that has a sub chat of its own does not belong in the main chat — the audit finds it and files it in its sub chat. Each tool and topic's record — its sub chat where one exists, its card, its repo — is kept matched and updated; where a thing has no sub chat, that is found out and recorded, not assumed.
 
 3. **MANDATORY TASK SYSTEM GOVERNANCE & ZERO LOSS OF INFORMATION:**
    - All information, ideas, suggestions, research items, and proposed work from the AI must be routed into a task system maintained inside the **AI tools section of the user profile folder** (`<username>_<AI_Name_Version>\tools\task_system\`).
@@ -75,11 +78,13 @@ until further notice "C:\Amd949609_Antigravity_v1" is the user folder to use.
 
 6. **Autonomous Task Execution & Off-Hours Work:**
    - Any technical work, optimization suggestions, investigations, research, or search ideas automatically become self-executing tasks for the AI in background / off-hours without user intervention.
+   - **Double-check after done (2026-12-09, user's order):** working consistently means the check runs every time — after the AI finishes a piece of work, it goes back through its own work and double-checks it for what was dropped, skipped, or done wrong, before the work counts as done.
 
 7. **Complaint = Immediate Fix Directive:**
    - If the user complains, mentions an issue, or expresses frustration, treat it as an immediate directive to diagnose and apply the complete end-to-end fix.
 
 8. **Zero Clarifying Questions on Direct Fixes:**
+   - Before the AI asks the user any question, it asks itself the question first and makes sure it does not already have the answer (2026-12-09, user's order — the self-question step of the questions rule under section 2).
    - Never ask clarifying or conversational questions when given a direct task or fix directive.
    - Never present option lists and ask the user to pick — select and execute the most effective, standard solution immediately. Everything not executed right there goes into the task system — nothing is "rejected", nothing is lost, nothing is asked.
 
