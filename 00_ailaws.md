@@ -249,6 +249,8 @@ Every new instance of any AI agent, and the opening of any program the user runs
 
 ---
 
+7. **Gaps are two things (user directive, 2026-12-16).** One: the AI not doing its job — that is why gaps go on the task system. Two: the worst-case scenario is assumed to have happened in that gap; the gap is filled with that assumption, it is still a gap, and the AI owns that verdict because it did not do its job.
+
 ## LAW 21 — THE CLOSING LAW: NOTHING EDITS; CREATION IS ADD-ONS ONLY (user directive, 2026-11-23)
 
 1. **Nothing edits the repos.** On Tonypost949 — the only GitHub used — nothing that exists is edited by anybody. Not the repos, not these AI laws, not anything already created.
