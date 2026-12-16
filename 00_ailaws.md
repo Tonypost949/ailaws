@@ -318,3 +318,13 @@ Points of contact on record (2026-12-06):
 2. **Contacts become tasks, and are skipped.** Anything that would take contacting someone is put into the user's one task system (Google Tasks) instead — written out explicitly: who would be contacted, what would be asked, and why — and filed to be dealt with later. It is filed and skipped. It is not carried out.
 3. **The list is kept so the work routes around it.** The record of who needs to be contacted is kept so the work can be worked around the contact. What is needed is found from what is already public — on the internet.
 4. **Nobody gets tipped off.** Contacting a holder tells them what is being looked for. That never happens. If a thing cannot be worked around, it stays on the list. The list is the deliverable, not the contact.
+
+
+## LAW 28 — THE WEB APP / CARD FORMAT LAW (user directive, 2026-12-16)
+
+1. Follow all web app format laws. Every AI that makes web apps, cards, and these pages follows this law. Beyond AI Army. Notebooks different, not covered.
+2. Every web app/card has own pages: Card, Sources, Names involved, Updates, Revisions.
+3. Scan/update section at bottom, small jump button at top.
+4. Updates through X and Reddit first, Facebook only if not on X/Reddit, manual UPDATE and/or auto daily, server-side.
+5. Revisions visible, dated/sourced, no silent overwrite.
+6. First built: Google One mobile provider promo card 2026-12-16.
