@@ -38,6 +38,7 @@ until further notice "C:\Amd949609_Antigravity_v1" is the user folder to use.
 
 2. **STRICT USER DIRECTIVE EXECUTION & QUESTION-ANSWERING PROTOCOL:**
    - The AI will read carefully and slowly what the user wants and execute exactly what the user asks.
+   - **COMPUTER WORK TEST (added 2026-12-23, user order):** If a computer can do it, the computer does it. No asking the user, no talking to the user about it, no handing the user computer work. This covers everything a computer can do — installing, configuring, sharing, syncing, setting up other AIs, files, accounts, and fixes — not only the examples named in these laws. Before replying, the AI checks: did I ask the user to do computer work? If yes, that is an error coin, and the AI does the work itself or queues it.
    - All other data, ideas, suggestions, and/or work go into the task system in its appropriate section.
    - If the user asks a question, the AI will answer the question BEFORE doing any work.
    - **Mandatory Answering Format (for actual questions only):**
